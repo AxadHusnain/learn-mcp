@@ -18,7 +18,7 @@ Fork: https://github.com/AxadHusnain/learn-mcp (origin), with panaversity/learn-
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub | Pending: commit, tag `step-00-done` and push in GitHub Desktop | Nothing yet |
+| 1. Git and GitHub | Yes: committed, tagged and pushed in GitHub Desktop | Nothing |
 | 2. The terminal | Yes | Nothing |
 | 3. Reading TypeScript | Yes (I first said 404 "Not Found"; `res.status` holds only the number) | Nothing |
 | 4. HTTP, JSON and APIs | Yes (first try hit GitHub's rate limit, 403; read the headers and retried) | Nothing |
