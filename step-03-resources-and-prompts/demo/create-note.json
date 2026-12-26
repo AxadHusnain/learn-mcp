@@ -1,0 +1,9 @@
+{
+	"jsonrpc": "2.0",
+	"id": 1,
+	"method": "tools/call",
+	"params": {
+		"name": "create_note",
+		"arguments": { "customer": "Karachi Foods", "kind": "call", "text": "Wants a price list on Friday" }
+	}
+}
